@@ -1,0 +1,105 @@
+@use "../base/vars" as *;
+@use "../helpers/functions" as *;
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-main;
+  color: $headings-color;
+}
+
+h1, .h1 {
+  font-size: rem-calc(99);
+  line-height: 1.2;
+  font-weight: 900;
+  @media screen and (max-width: 1024px) {
+    font-size: rem-calc(56);
+  }
+  @media screen and (max-width: 768px) {
+    font-size: rem-calc(40);
+  }
+}
+h2, .h2 {
+  font-size: rem-calc(54);
+  font-weight: 500;
+  @media screen and (max-width: 1024px) {
+    font-size: rem-calc(48);
+  }
+  @media screen and (max-width: 768px) {
+    font-size: rem-calc(32);
+  }
+}
+h3, .h3 {
+  font-size: rem-calc(45);
+  font-weight: 500;
+  @media screen and (max-width: 1024px) {
+    font-size: rem-calc(40);
+  }
+  @media screen and (max-width: 768px) {
+    font-size: rem-calc(30);
+  }
+}
+h4, .h4 {
+  font-size: rem-calc(36);
+  font-weight: 500;
+  @media screen and (max-width: 1024px) {
+    font-size: rem-calc(32);
+  }
+  @media screen and (max-width: 768px) {
+    font-size: rem-calc(28);
+  }
+}
+h5, .h5 {
+  font-size: rem-calc(27);
+  font-weight: 500;
+  @media screen and (max-width: 1024px) {
+    font-size: rem-calc(24);
+  }
+}
+h6, .h6 {
+  font-size: rem-calc(18);
+  font-weight: 500;
+}
+
+p {
+  font-size: rem-calc(18);
+  line-height: 1.6;
+  @media screen and (max-width: 1024px) {
+    font-size: rem-calc(16);
+  }
+}
+
+.eyebrow {
+  font-size: rem-calc(12.6);
+  line-height: 2;
+  font-weight: 800;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  &-medium {
+    font-size: rem-calc(14.4);
+  }
+}
+
+a {
+
+  &.button {
+    padding: rem-calc(14.75 16);
+    max-width: rem-calc(197);
+    width: 100%;
+    background-color: $pink;
+    color: white;
+    transition: 0.3s ease-in-out;
+    border: 1px solid $pink;
+    border-radius: 36px;
+    display: block;
+    text-decoration: unset;
+    text-align: center;
+    font-size: rem-calc(13.5);
+    font-weight: 500;
+    letter-spacing: 2px;
+    line-height: 1;
+    text-transform: uppercase;
+    &:hover, &:focus {
+      background-color: white;
+      color: $pink;
+    }
+  }
+}

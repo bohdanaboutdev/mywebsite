@@ -1,0 +1,183 @@
+@use "../base/vars" as *;
+@use "../helpers/functions" as *;
+
+.benefits-section {
+  padding-top: rem-calc(144);
+  padding-bottom: rem-calc(189);
+  position: relative;
+  margin-top: rem-calc(-72);
+  @media screen and (max-width: 1024px) {
+    margin-top: 0;
+    padding-top: rem-calc(120);
+    padding-bottom: rem-calc(120);
+  }
+  @media screen and (max-width: 768px) {
+    padding-top: rem-calc(80);
+    padding-bottom: rem-calc(80);
+  }
+  &:before {
+    content: '';
+    position: absolute;
+    height: 100%;
+    width: 69%;
+    background-color: $secondary300;
+    left: 0;
+    top: 0;
+    z-index: -1;
+    @media screen and (max-width: 1024px) {
+      width: 100%;
+    }
+  }
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    .left-col, .right-col {
+      width: 50%;
+    }
+    .left-col {
+      position: relative;
+      &:before {
+        content: '';
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(0deg,rgba(49, 18, 81, 0) 0%, rgba(48, 18, 78, 1) 80%);
+        z-index: -1;
+        top: 0;
+        left: 0;
+      }
+      @media screen and (min-width: 1025px) {
+        padding-right: rem-calc(128);
+      }
+      @media screen and (max-width: 1024px) {
+        padding-right: rem-calc(32);
+      }
+      @media screen and (max-width: 768px) {
+        width: 100%;
+        padding-right: 0;
+      }
+      .eyebrow {
+        margin-bottom: rem-calc(11);
+        color: $pink;
+      }
+      h3 {
+        margin-bottom: rem-calc(17);
+        color: white;
+      }
+      p {
+        margin-bottom: rem-calc(71);
+        color: white;
+      }
+      .bold {
+        margin-bottom: rem-calc(48);
+        font-weight: 800;
+        color: white;
+      }
+    }
+    .right-col {
+      @media screen and (min-width: 1025px) {
+        padding-top: rem-calc(54);
+      }
+      @media screen and (max-width: 768px) {
+        width: 100%;
+        padding-top: rem-calc(36);
+      }
+      .slider {
+        position: relative;
+        width: 100%;
+
+        &__slides {
+          position: relative;
+          overflow: hidden;
+          padding-right: rem-calc(98);
+          display: grid;
+          @media screen and (max-width: 1024px) {
+            padding-right: rem-calc(80);
+          }
+        }
+
+        &__item {
+          grid-area: 1 / 1;
+          opacity: 0;
+          visibility: hidden;
+          transition: opacity 0.6s ease-in-out, visibility 0.6s;
+          display: block;
+
+          &.is-active {
+            opacity: 1;
+            visibility: visible;
+          }
+
+          img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            max-height: rem-calc(612);
+            object-fit: cover;
+            @media screen and (max-width: 768px) {
+              max-height: rem-calc(500);
+            }
+          }
+        }
+
+        &__controls {
+          display: flex;
+          align-items: center;
+          justify-content: flex-end;
+          padding-top: rem-calc(40);
+          padding-right: rem-calc(98);
+          @media screen and (max-width: 1024px) {
+            padding-right: rem-calc(80);
+          }
+        }
+
+        &__counter {
+          color: $secondary100;
+          font-size: rem-calc(12.6);
+          font-weight: 800;
+          line-height: 2;
+          letter-spacing: 6px;
+          @media screen and (max-width: 1024px) {
+            color: white;
+          }
+        }
+
+        &__btns {
+          height: rem-calc(27);
+        }
+
+        &__btn {
+          transition: 0.3s;
+          margin-left: rem-calc(18);
+          background: transparent;
+          border: unset;
+          cursor: pointer;
+          height: rem-calc(27);
+          @media screen and (max-width: 1024px) {
+            svg {
+              fill: white;
+            }
+          }
+        }
+
+        &__content {
+          position: absolute;
+          top: 50%;
+          right: rem-calc(-35);
+          transform: translateY(-50%) rotate(90deg);
+          p {
+            color: $secondary100;
+            font-size: rem-calc(12.6);
+            font-weight: 800;
+            line-height: 2;
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            @media screen and (max-width: 1024px) {
+              color: white;
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+@use "base/typography";
+@use "sections/header";
+@use "sections/footer";
+@use "sections/hero";
+@use "sections/intro";
+@use "sections/benefits";
+@use "sections/subscribe";
+
+@use "./base/vars" as *;
+@use "./helpers/functions" as *;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+
+  @media screen and (min-width: 1440px) {
+    font-size: 1.111111vw;
+  }
+
+  @media screen and (min-width: 2560px) {
+    font-size: 28.44px;
+  }
+}
+
+body {
+  font-family: $font-main;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: $global-width;
+  width: 100%;
+  margin: 0 auto;
+  padding-left: rem-calc(20);
+  padding-right: rem-calc(20);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+[data-scroll] {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+  will-change: opacity, transform;
+
+  &.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

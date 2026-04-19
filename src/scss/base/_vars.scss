@@ -1,0 +1,22 @@
+@use "../helpers/functions" as *;
+
+$primary-color: #333;
+$accent-color: #007bff;
+$pink: #F61067;
+$secondary100: #5E239D;
+$secondary200: #3A0475;
+$secondary300: #30124E;
+$secondary400: #150433;
+$tetriary: #00F0B5;
+$tetriary-light: #6DECAF;
+$headings-color: #30233D;
+$main-text: #776C82;
+$light-grey: #F4F4ED;
+$grey: #9B94A3;
+
+$font-main: 'M PLUS 1p', sans-serif;
+
+$global-width: rem-calc(1146);
+$min-padding: rem-calc(20);
+
+$page-offset: max(#{$min-padding}, calc(((100vw - #{$global-width}) / 2) + #{rem-calc(10)}));
